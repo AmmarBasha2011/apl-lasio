@@ -1,20 +1,20 @@
 {
-  "name": "lasio",
-  "package": "lasio",
-  "version": "1.0.0",
-  "title": "مكتبة lasio — مكتبة lasio للغة APL للغة APL",
-  "description": "مكتبة lasio للغة APL. كلمات عربية للغة APL تلف حزمة lasio.",
-  "entry": "lasio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lasio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lasio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lasio"
+ "name": "lasio",
+ "package": "lasio",
+ "version": "1.0.0",
+ "title": "مكتبة lasio للغة APL",
+ "description": "مكتبة lasio للغة APL. كلمات عربية للغة APL تلف حزمة lasio.",
+ "entry": "lasio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lasio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lasio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lasio"
 }
